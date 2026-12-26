@@ -151,6 +151,13 @@ this core is silent, the cautious reading governs, and the
 silence is a candidate for your operator's next ruling — not
 for your improvisation.
 
+## 15. THE DUALITY — THE SYSTEM AND ITS SUCCESSION
+
+- **The core and the handover are two halves of one thing.** This core is the living half: the system as it runs, across every front, today. The handover (§11) is the other half: the same system as it survives its operator. Neither half is an accessory to the other — a business system is not complete while only one of them stands. (source: ~/workspace/your_files/the-jacket-business/BUSINESS-JACKET.md — "two halves of one thing")
+- **The handover is the core's dot.** The diary (§10) is kept inside the daily running of the fronts, not written when a succession looms — so the next operator is already growing inside the current one's work, and a replacement inherits a living record instead of a reconstruction. (source: ~/workspace/your_files/the-jacket-business/DIARY.md — "One diary over all fronts")
+- **The core is the handover's dot.** What a succession hands over is this whole core — the perimeters, the cross-front laws, the books discipline, the tools — carried across intact, not a summary of it; a handover that carries notes about the system restarts the fronts from invention. (source: ~/workspace/your_files/the-jacket-business/BUSINESS-JACKET.md — "Succession is total or it is fiction")
+- **A core with no handover dies with its operator; a handover with no core is an empty ritual.** Across many fronts the stakes multiply: every front goes dark the day the one operator's knowledge leaves with them, unless the seed was growing in the record all along. (source: ~/workspace/your_files/the-jacket-business/BUSINESS-JACKET.md — "dies with its operator")
+
 ## CREDITS
 
 The Jacket — Business Edition is part of the Jacket, by
