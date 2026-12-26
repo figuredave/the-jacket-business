@@ -1,0 +1,15 @@
+{"kind": "post", "item": "V5", "pitch": "winter-special", "material": "real", "at": "2026-12-21"}
+{"kind": "post", "item": "V1", "pitch": "spring-launch", "material": "real", "at": "2026-12-25"}
+{"kind": "reach", "unit": "u1", "at": "2026-12-25"}
+{"kind": "reach", "unit": "u2", "at": "2026-12-25"}
+{"kind": "reach", "unit": "u3", "at": "2026-12-25"}
+{"kind": "reach", "unit": "u4", "at": "2026-12-25"}
+{"kind": "reach", "unit": "u5", "at": "2026-12-25"}
+{"kind": "reach", "unit": "u6", "at": "2026-12-25"}
+{"kind": "engage", "unit": "u1", "at": "2026-12-25"}
+{"kind": "engage", "unit": "u2", "at": "2026-12-25"}
+{"kind": "engage", "unit": "u3", "at": "2026-12-25"}
+{"kind": "engage", "unit": "u4", "at": "2026-12-25"}
+{"kind": "trail", "unit": "u1", "via_item": "V5", "at": "2026-12-25"}
+{"kind": "trail", "unit": "u2", "via_item": "V5", "at": "2026-12-25"}
+{"kind": "convert", "unit": "u1", "at": "2026-12-25"}

@@ -1,0 +1,4 @@
+{"kind": "in", "amount": 1200, "category": "sales", "at": "2026-12-01", "memo": "December sales, first batch"}
+{"kind": "out", "amount": 150, "category": "operations", "at": "2026-12-05", "memo": "tooling for this front"}
+{"kind": "out", "amount": 40, "category": "supplies", "at": "2026-12-06", "memo": "supplies"}
+{"kind": "in", "amount": 300, "category": "sales", "at": "2026-12-10", "memo": "December sales, second batch"}
